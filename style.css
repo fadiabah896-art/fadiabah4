@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+   
+
+}
+
+.parfum{
+     min-height: 100vh;
+    width: 100%;
+    background-color: rgb(127, 140, 214);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+   
+}
+.namep{
+  color: rgb(255, 255, 255);
+   font-family: unset;
+    
+    padding-top: 20px;
+    padding-left: 40px;
+    font-weight: 900;
+    font-size: 100px;
+    margin-left: 400px;
+    
+}
+.name1{
+    margin-left: 450px;
+    
+
+}
+.name3{
+    margin-left: 550px;
+    margin-top: -400px;
+}
+.parfum2{
+    min-height: 160vh;
+    width: 100%;
+    background-color: rgb(127, 140, 214);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    
+}
+.vid3{
+    margin-top: 50px;
+    margin-left: 150px;
+    width: 100%;
+}
